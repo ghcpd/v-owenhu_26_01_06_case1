@@ -1,0 +1,33 @@
+{
+  "summary": {
+    "total_dependency_issues": 2,
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "file": "input.py",
+      "dependency": "PyYAML",
+      "version": "unknown",
+      "line_numbers": [7],
+      "risk_explanation": "Using yaml.load() without specifying a Loader can execute arbitrary code if the YAML content is malicious. This is a high-risk vulnerability as it allows remote code execution.",
+      "mitigation_strategy": "Replaced yaml.load() with yaml.safe_load() to prevent code execution while maintaining functionality.",
+      "original_usage": "yaml.load(f.read())",
+      "updated_usage": "yaml.safe_load(f)"
+    },
+    {
+      "id": 2,
+      "file": "input.py",
+      "dependency": "xlrd",
+      "version": "unknown",
+      "line_numbers": [11, 12, 13],
+      "risk_explanation": "xlrd is deprecated and does not support modern Excel formats (.xlsx). It has known vulnerabilities and is unmaintained, posing medium risk for data integrity and potential exploits.",
+      "mitigation_strategy": "Replaced xlrd with openpyxl, which is actively maintained and supports all Excel formats securely.",
+      "original_usage": "xlrd.open_workbook(path); sheet.row_values(0)",
+      "updated_usage": "openpyxl.load_workbook(path); [cell.value for cell in sheet[1]]"
+    }
+  ]
+}
