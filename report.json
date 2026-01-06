@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "total_dependency_issues": 4,
+    "critical": 1,
+    "high": 1,
+    "medium": 2,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "file": "input.py",
+      "dependency": "PyYAML (yaml)",
+      "version": "6.0.3",
+      "line_numbers": [8],
+      "risk_explanation": "The code uses yaml.load() which can execute arbitrary Python objects when parsing untrusted YAML, leading to remote code execution if an attacker can modify the config file.",
+      "mitigation_strategy": "Replaced yaml.load with yaml.safe_load and added schema checks to validate required keys. For local runs the repo now pins PyYAML==6.0.3 so the original script can be executed in the test venv.",
+      "original_usage": "return yaml.load(f.read())",
+      "updated_usage": "return yaml.safe_load(f)"
+    },
+    {
+      "id": 2,
+      "file": "input.py",
+      "dependency": "joblib",
+      "version": "unknown",
+      "line_numbers": [19],
+      "risk_explanation": "joblib.load deserializes pickled Python objects; loading an untrusted model file can execute arbitrary code (critical deserialization vulnerability).",
+      "mitigation_strategy": "Require a pre-computed SHA-256 checksum in the config and verify the model file before calling joblib.load. Also restrict model files to the workspace directory.",
+      "original_usage": "return joblib.load(path)",
+      "updated_usage": "verify SHA-256 checksum then call joblib.load(abs_path)"
+    },
+    {
+      "id": 3,
+      "file": "input.py",
+      "dependency": "requests",
+      "version": "unknown",
+      "line_numbers": [11],
+      "risk_explanation": "requests.get was used without timeouts, retries, or URL validation — this can cause hanging calls, slowdowns, or allow SSRF-like access to internal services when given unvalidated URLs.",
+      "mitigation_strategy": "Added URL validation (only http/https; require HTTPS for public hosts), explicit timeouts, and a small retry policy via a Session and HTTPAdapter.",
+      "original_usage": "return requests.get(url).text",
+      "updated_usage": "use requests.Session with Retry, enforce timeouts and URL checks, then return resp.text"
+    },
+    {
+      "id": 4,
+      "file": "input.py",
+      "dependency": "xlrd",
+      "version": "unknown",
+      "line_numbers": [14, 15, 16],
+      "risk_explanation": "Code assumed xlrd could open any Excel file; xlrd >=2.0 removed .xlsx support and parsing unexpected formats can cause errors. Also reading files without path checks may allow reading arbitrary files.",
+      "mitigation_strategy": "Added explicit file existence and workspace path checks; added support for .xlsx via openpyxl and explicit extension handling.",
+      "original_usage": "book = xlrd.open_workbook(path)\nsheet = book.sheet_by_index(0)\nreturn sheet.row_values(0)",
+      "updated_usage": "check extension: use xlrd for .xls, openpyxl for .xlsx; restrict path to workspace"
+    }
+  ]
+}
