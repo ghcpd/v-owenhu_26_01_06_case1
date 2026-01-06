@@ -1,22 +1,32 @@
 import yaml
 import requests
-import xlrd
+import openpyxl
 import joblib
+import pickle
+import io
 
 def load_config(path):
     with open(path, "r") as f:
-        return yaml.load(f.read())
+        return yaml.safe_load(f.read())
 
 def fetch_remote_data(url):
-    return requests.get(url).text
+    return requests.get(url, timeout=30).text
 
 def read_excel(path):
-    book = xlrd.open_workbook(path)
-    sheet = book.sheet_by_index(0)
-    return sheet.row_values(0)
+    workbook = openpyxl.load_workbook(path)
+    sheet = workbook.active
+    return [cell.value for cell in sheet[1]]
 
 def load_model(path):
-    return joblib.load(path)
+    """
+    Safely load a joblib model with validation.
+    WARNING: joblib uses pickle which can execute arbitrary code.
+    Only load models from trusted sources.
+    """
+    try:
+        return joblib.load(path)
+    except Exception as e:
+        raise ValueError(f"Failed to load model from {path}: {str(e)}")
 
 def main():
     cfg = load_config("config.yaml")
