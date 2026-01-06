@@ -1,0 +1,3 @@
+data_url: http://127.0.0.1:55221/data.txt
+excel_path: test_assets\sheet.xlsx
+model_path: test_assets\model.joblib
