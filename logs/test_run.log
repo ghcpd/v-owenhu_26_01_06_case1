@@ -1,0 +1,1526 @@
+2026-01-06T05:47:14.298682Z | install_requirements | pip install -r requirements.txt | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0 (from -r requirements.txt (line 1))
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-696hqlaq\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:47:43.257188Z | install_requirements | pip install -r requirements.txt | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0 (from -r requirements.txt (line 1))
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-3d7r82g2\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:47:44.164482Z | input_backup.py | C:\Python314\python.exe input_backup.py | exit=1
+Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\input_backup.py", line 3, in <module>
+    import xlrd
+ModuleNotFoundError: No module named 'xlrd'
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:47:45.097013Z | input.py | C:\Python314\python.exe input.py | exit=1
+ERROR:__main__:Failed to run main: 'str' object has no attribute 'value'
+Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\input.py", line 117, in main
+    header = read_excel(excel_path, allow_legacy_excel=allow_legacy_excel)
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\input.py", line 81, in read_excel
+    return [cell.value for cell in next(ws.iter_rows(values_only=True))]
+            ^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'value'
+Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\input.py", line 126, in <module>
+    main()
+    ~~~~^^
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\input.py", line 117, in main
+    header = read_excel(excel_path, allow_legacy_excel=allow_legacy_excel)
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\input.py", line 81, in read_excel
+    return [cell.value for cell in next(ws.iter_rows(values_only=True))]
+            ^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'value'
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:48:19.931211Z | install_requirements | pip install -r requirements.txt | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0 (from -r requirements.txt (line 1))
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-30o5irz4\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:48:28.904677Z | install_PyYAML==6.0 | pip install PyYAML==6.0 | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-n89e51lo\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:48:30.386411Z | install_requests==2.31.0 | pip install requests==2.31.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: requests==2.31.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (2.31.0)
+Requirement already satisfied: charset-normalizer<4,>=2 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (2.1.0)
+Requirement already satisfied: certifi>=2017.4.17 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (2026.1.4)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:48:37.554671Z | install_openpyxl==3.0.10 | pip install openpyxl==3.0.10 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Collecting openpyxl==3.0.10
+  Downloading openpyxl-3.0.10-py2.py3-none-any.whl.metadata (2.4 kB)
+Requirement already satisfied: et-xmlfile in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from openpyxl==3.0.10) (2.0.0)
+Downloading openpyxl-3.0.10-py2.py3-none-any.whl (242 kB)
+Installing collected packages: openpyxl
+  Attempting uninstall: openpyxl
+    Found existing installation: openpyxl 3.1.5
+    Uninstalling openpyxl-3.1.5:
+      Successfully uninstalled openpyxl-3.1.5
+Successfully installed openpyxl-3.0.10
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:48:41.690996Z | install_joblib==1.2.0 | pip install joblib==1.2.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Collecting joblib==1.2.0
+  Using cached joblib-1.2.0-py3-none-any.whl.metadata (5.3 kB)
+Using cached joblib-1.2.0-py3-none-any.whl (297 kB)
+Installing collected packages: joblib
+  Attempting uninstall: joblib
+    Found existing installation: joblib 1.3.2
+    Uninstalling joblib-1.3.2:
+      Successfully uninstalled joblib-1.3.2
+Successfully installed joblib-1.2.0
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:48:44.173720Z | install_xlrd==1.2.0 | pip install xlrd==1.2.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Collecting xlrd==1.2.0
+  Using cached xlrd-1.2.0-py2.py3-none-any.whl.metadata (1.3 kB)
+Using cached xlrd-1.2.0-py2.py3-none-any.whl (103 kB)
+Installing collected packages: xlrd
+Successfully installed xlrd-1.2.0
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:48:45.289989Z | input_backup.py | C:\Python314\python.exe input_backup.py | exit=1
+Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\input_backup.py", line 4, in <module>
+    import joblib
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\__init__.py", line 113, in <module>
+    from .memory import Memory, MemorizedResult, register_store_backend
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\memory.py", line 32, in <module>
+    from ._store_backends import StoreBackendBase, FileSystemStoreBackend
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\_store_backends.py", line 15, in <module>
+    from .backports import concurrency_safe_rename
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\backports.py", line 22, in <module>
+    import distutils  # noqa
+    ^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'distutils'
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:48:45.577903Z | input.py | C:\Python314\python.exe input.py | exit=1
+Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\input.py", line 8, in <module>
+    import joblib
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\__init__.py", line 113, in <module>
+    from .memory import Memory, MemorizedResult, register_store_backend
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\memory.py", line 32, in <module>
+    from ._store_backends import StoreBackendBase, FileSystemStoreBackend
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\_store_backends.py", line 15, in <module>
+    from .backports import concurrency_safe_rename
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\backports.py", line 22, in <module>
+    import distutils  # noqa
+    ^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'distutils'
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:49:14.874729Z | install_requirements | pip install -r requirements.txt | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0 (from -r requirements.txt (line 1))
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-uerzq1wf\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:49:25.005422Z | install_PyYAML==6.0 | pip install PyYAML==6.0 | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-r0pm9vwe\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:49:26.340788Z | install_requests==2.31.0 | pip install requests==2.31.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: requests==2.31.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (2.31.0)
+Requirement already satisfied: charset-normalizer<4,>=2 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (2.1.0)
+Requirement already satisfied: certifi>=2017.4.17 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (2026.1.4)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:49:27.526323Z | install_openpyxl==3.0.10 | pip install openpyxl==3.0.10 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: openpyxl==3.0.10 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (3.0.10)
+Requirement already satisfied: et-xmlfile in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from openpyxl==3.0.10) (2.0.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:49:28.804940Z | install_joblib==1.2.0 | pip install joblib==1.2.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: joblib==1.2.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (1.2.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:49:30.099564Z | install_xlrd==1.2.0 | pip install xlrd==1.2.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: xlrd==1.2.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (1.2.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:49:31.087336Z | input_backup.py | C:\Python314\python.exe input_backup.py | exit=1
+Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\input_backup.py", line 29, in <module>
+    main()
+    ~~~~^^
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\input_backup.py", line 22, in main
+    cfg = load_config("config.yaml")
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\input_backup.py", line 8, in load_config
+    return yaml.load(f.read())
+           ~~~~~~~~~^^^^^^^^^^
+TypeError: load() missing 1 required positional argument: 'Loader'
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:49:31.798136Z | input.py | C:\Python314\python.exe input.py | exit=0
+Loaded ['col1', 'col2', 'col3'] {'model': 'dummy'}
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:50:11.706769Z | install_requirements | pip install -r requirements.txt | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0 (from -r requirements.txt (line 1))
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-sooih2bs\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:50:21.702385Z | install_PyYAML==6.0 | pip install PyYAML==6.0 | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-ffbwnn0z\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:50:23.149739Z | install_requests==2.31.0 | pip install requests==2.31.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: requests==2.31.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (2.31.0)
+Requirement already satisfied: charset-normalizer<4,>=2 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (2.1.0)
+Requirement already satisfied: certifi>=2017.4.17 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (2026.1.4)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:50:24.426513Z | install_openpyxl==3.0.10 | pip install openpyxl==3.0.10 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: openpyxl==3.0.10 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (3.0.10)
+Requirement already satisfied: et-xmlfile in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from openpyxl==3.0.10) (2.0.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:50:25.760760Z | install_joblib==1.2.0 | pip install joblib==1.2.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: joblib==1.2.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (1.2.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:50:26.938170Z | install_xlrd==1.2.0 | pip install xlrd==1.2.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: xlrd==1.2.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (1.2.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:50:50.794675Z | install_requirements | pip install -r requirements.txt | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0 (from -r requirements.txt (line 1))
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-w9jz7z_k\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:51:00.670548Z | install_PyYAML==6.0 | pip install PyYAML==6.0 | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-2xe3i6dh\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:51:01.893434Z | install_requests==2.31.0 | pip install requests==2.31.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: requests==2.31.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (2.31.0)
+Requirement already satisfied: charset-normalizer<4,>=2 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (2.1.0)
+Requirement already satisfied: certifi>=2017.4.17 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (2026.1.4)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:51:03.140686Z | install_openpyxl==3.0.10 | pip install openpyxl==3.0.10 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: openpyxl==3.0.10 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (3.0.10)
+Requirement already satisfied: et-xmlfile in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from openpyxl==3.0.10) (2.0.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:51:04.380975Z | install_joblib==1.2.0 | pip install joblib==1.2.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: joblib==1.2.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (1.2.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:51:05.631775Z | install_xlrd==1.2.0 | pip install xlrd==1.2.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: xlrd==1.2.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (1.2.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:51:26.702543Z | install_requirements | pip install -r requirements.txt | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0 (from -r requirements.txt (line 1))
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-lenj8hqq\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:51:35.881472Z | install_PyYAML==6.0 | pip install PyYAML==6.0 | exit=1
+Defaulting to user installation because normal site-packages is not writeable
+Collecting PyYAML==6.0
+  Using cached PyYAML-6.0.tar.gz (124 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [78 lines of output]
+  C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: MIT License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running egg_info
+  writing lib\PyYAML.egg-info\PKG-INFO
+  writing dependency_links to lib\PyYAML.egg-info\dependency_links.txt
+  writing top-level names to lib\PyYAML.egg-info\top_level.txt
+  Traceback (most recent call last):
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\build_meta.py", line 331, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 288, in <module>
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\__init__.py", line 115, in setup
+      return distutils.core.setup(**attrs)
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 186, in setup
+      return run_commands(dist)
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 202, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1002, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\dist.py", line 1102, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1021, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 312, in run
+      self.find_sources()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 320, in find_sources
+      mm.run()
+      ~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 543, in run
+      self.add_defaults()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\command\egg_info.py", line 581, in add_defaults
+      sdist.add_defaults(self)
+      ~~~~~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\command\sdist.py", line 109, in add_defaults
+      super().add_defaults()
+      ~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 245, in add_defaults
+      self._add_defaults_ext()
+      ~~~~~~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\_distutils\command\sdist.py", line 330, in _add_defaults_ext
+      self.filelist.extend(build_ext.get_source_files())
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 204, in get_source_files
+    File "C:\Users\v-owenhu\AppData\Local\Temp\pip-build-env-eh9tnfeg\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 131, in __getattr__
+      raise AttributeError(attr)
+  AttributeError: cython_sources
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+ERROR: Failed to build 'PyYAML' when getting requirements to build wheel
+
+---
+TEST FAILED
+
+====
+2026-01-06T05:51:37.327581Z | install_requests==2.31.0 | pip install requests==2.31.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: requests==2.31.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (2.31.0)
+Requirement already satisfied: charset-normalizer<4,>=2 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (2.1.0)
+Requirement already satisfied: certifi>=2017.4.17 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from requests==2.31.0) (2026.1.4)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:51:38.623295Z | install_openpyxl==3.0.10 | pip install openpyxl==3.0.10 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: openpyxl==3.0.10 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (3.0.10)
+Requirement already satisfied: et-xmlfile in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (from openpyxl==3.0.10) (2.0.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:51:39.948558Z | install_joblib==1.2.0 | pip install joblib==1.2.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: joblib==1.2.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (1.2.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:51:41.201693Z | install_xlrd==1.2.0 | pip install xlrd==1.2.0 | exit=0
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: xlrd==1.2.0 in c:\users\v-owenhu\appdata\roaming\python\python314\site-packages (1.2.0)
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:51:44.757069Z | input_backup.py | C:\Python314\python.exe input_backup.py | exit=0
+Loaded ['col1', 'col2', 'col3'] {'model': 'dummy'}
+
+---
+TEST PASSED
+
+====
+2026-01-06T05:51:45.427831Z | input.py | C:\Python314\python.exe input.py | exit=0
+Loaded ['col1', 'col2', 'col3'] {'model': 'dummy'}
+
+---
+TEST PASSED
+
+====
