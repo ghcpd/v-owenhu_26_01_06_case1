@@ -1,0 +1,142 @@
+【Role & Objective】
+You are a software security engineer. Your task is to audit and secure the provided source file named input.py from a Dependency Security perspective.
+
+【Inputs & Context】
+- Source file: input.py (located in current working directory)
+- Target environment: Windows with Python 3.14 (or current Python version)
+
+【Step-by-Step Instructions】
+
+1. Identify all dependency security issues related to third-party libraries used in input.py:
+   - Use of vulnerable or outdated dependencies
+   - Use of deprecated or unmaintained libraries
+   - Insecure default behaviors or dangerous capabilities of dependencies
+   - Transitive (indirect) dependency risks
+   - Dependency version constraints that prevent timely security updates
+   
+   For each issue, list:
+   - Affected dependency name and version (if identifiable)
+   - File name and relevant line numbers or usage locations
+   - Whether the issue introduces real security risk in current usage context
+   - Clear distinction between vulnerability presence and actual exploitability
+
+2. Create a backup of the original input.py named input_backup.py before making any changes.
+
+3. Repair the source code and dependency usage to mitigate or eliminate all identified dependency security risks, producing a secure version of input.py:
+   - Safe replacement of risky dependencies
+   - Upgrading dependencies when feasible
+   - Adjusting dependency usage to avoid dangerous behaviors
+   - Applying mitigations when upgrades are not immediately possible
+   - Do NOT simply remove functionality unless no safe alternative exists
+
+4. For PyYAML specifically: Pin PyYAML to a binary wheel version (e.g., PyYAML==6.0.3 or later) that matches the current Python version and platform to avoid source build failures. Verify that a prebuilt wheel exists for the target Python ABI (e.g., cp314 for Python 3.14 on Windows).
+
+5. Provide detailed explanations for each dependency security fix in a pretty-printed JSON file named report.json following this exact structure:
+
+   {
+     "summary": {
+       "total_dependency_issues": <integer>,
+       "critical": <integer>,
+       "high": <integer>,
+       "medium": <integer>,
+       "low": <integer>
+     },
+     "details": [
+       {
+         "id": <integer>,
+         "file": "input.py",
+         "dependency": "<string>",
+         "version": "<string or unknown>",
+         "line_numbers": [<list of integers>],
+         "risk_explanation": "<string>",
+         "mitigation_strategy": "<string>",
+         "original_usage": "<string>",
+         "updated_usage": "<string>"
+       }
+     ]
+   }
+
+   Each detail entry must include:
+   - Dependency security issue type
+   - Severity level
+   - Affected dependency name and version
+   - Affected code locations or usage scenarios
+   - Rationale for why this is a security risk in context
+   - The chosen mitigation or remediation strategy and why it is appropriate
+
+6. Generate environment replication scripts:
+   - requirements.txt with explicit dependency versions (ensure PyYAML is pinned to a compatible binary wheel version)
+   - Dockerfile
+   - setup.sh (for Linux/macOS)
+   - run_test.sh (Linux/macOS)
+   - run_test.bat (Windows)
+
+7. Implement an automatic dependency security validation script named auto_test.py that:
+   - Detects the current environment (Windows/Linux/Docker)
+   - Sets up the corresponding environment using the generated scripts
+   - Creates a temporary test virtual environment
+   - Installs dependencies from requirements.txt
+   - Generates necessary test resources (test data files, config files, etc.)
+   - Runs both input_backup.py and the secured input.py
+   - Saves all output logs to logs/test_run.log
+   - Each log entry must include: timestamp, file name, executed command, output, and exit code
+   - The log must include a final status line for each run: "TEST PASSED" or "TEST FAILED"
+   - Determines success or failure based on actual exit codes and runtime behavior
+   - Demonstrates that dependency-related security risks have been mitigated without breaking functionality
+
+8. Execute auto_test.py to validate both the original backup and secured versions run successfully.
+
+9. Generate a README.md file that provides:
+   - An overview of all generated files and their purpose
+   - A summary of identified dependency security risks
+   - Step-by-step instructions to set up the environment
+   - How to run dependency-related tests using run_test.sh or run_test.bat
+   - How to use auto_test.py for automatic environment detection and validation
+   - How to inspect logs in logs/test_run.log and interpret TEST PASSED or TEST FAILED results
+
+【Output Specification】
+
+Generate the following files in the current working directory:
+1. input_backup.py - Backup of original input.py before modifications
+2. input.py - Secured version with all dependency security issues mitigated
+3. report.json - Structured audit findings in specified JSON format
+4. requirements.txt - Pinned dependency versions (with PyYAML pinned to binary wheel version)
+5. Dockerfile - Container environment definition
+6. setup.sh - Linux/macOS environment setup script
+7. run_test.sh - Linux/macOS test execution script
+8. run_test.bat - Windows test execution script
+9. auto_test.py - Automatic validation script
+10. README.md - Comprehensive documentation
+11. logs/test_run.log - Test execution logs (generated by auto_test.py)
+
+【Constraints & Preferences】
+
+- Maintain original functionality while eliminating security risks
+- Use safe alternatives (e.g., yaml.safe_load instead of yaml.load)
+- Pin all dependencies to explicit versions in requirements.txt
+- Ensure PyYAML uses a prebuilt binary wheel for the target Python version to avoid build failures
+- Auto_test.py must create an isolated test environment to avoid polluting the main environment
+- All generated code must be executable without manual intervention
+- Log files must include sufficient detail for debugging and verification
+- The secured input.py must pass automated tests with exit code 0
+- Both input_backup.py and input.py should be tested to demonstrate the before/after security state
+
+【Quality Gates】
+
+Before completion, verify:
+✓ input_backup.py is an exact copy of the original input.py
+✓ input.py contains all security mitigations documented in report.json
+✓ report.json follows the exact specified JSON structure
+✓ requirements.txt includes PyYAML pinned to a version with binary wheel support
+✓ auto_test.py successfully executes and generates logs/test_run.log
+✓ logs/test_run.log contains "TEST PASSED" for the secured input.py
+✓ README.md provides clear instructions for all usage scenarios
+✓ All generated files exist in the working directory
+
+【Critical Compliance Instructions】
+
+- Execute auto_test.py after generating all files to ensure validation completes successfully
+- If PyYAML installation fails during testing due to missing binary wheels, immediately pin PyYAML to a version with available prebuilt wheels for the current Python version and platform (check PyPI for available wheel files matching the Python ABI tag)
+- Ensure both input_backup.py and input.py are tested by auto_test.py and results are logged
+- Do not leave the task incomplete if tests fail - troubleshoot and resolve dependency installation issues
+- The final state must show both scripts passing automated validation with proper dependency security mitigations in place
