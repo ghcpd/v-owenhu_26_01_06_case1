@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "total_dependency_issues": 4,
+    "critical": 2,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "file": "input.py",
+      "dependency": "PyYAML (yaml)",
+      "version": "unknown",
+      "line_numbers": [6, 7, 8],
+      "risk_explanation": "Using yaml.load on untrusted input can lead to arbitrary code execution during deserialization.",
+      "mitigation_strategy": "Use yaml.safe_load and validate the parsed contents.",
+      "original_usage": "yaml.load(f.read())",
+      "updated_usage": "yaml.safe_load(f.read())"
+    },
+    {
+      "id": 2,
+      "file": "input.py",
+      "dependency": "requests",
+      "version": "unknown",
+      "line_numbers": [10, 11],
+      "risk_explanation": "requests.get without timeout or host validation can cause indefinite blocking (DoS) and may allow SSRF if given attacker-controlled URLs.",
+      "mitigation_strategy": "Add a default timeout, validate URL scheme, and optionally enforce ALLOWED_HOSTS whitelist via environment variable.",
+      "original_usage": "requests.get(url).text",
+      "updated_usage": "requests.get(url, timeout=5) with host validation and resp.raise_for_status()"
+    },
+    {
+      "id": 3,
+      "file": "input.py",
+      "dependency": "xlrd",
+      "version": "unknown",
+      "line_numbers": [13, 14, 15, 16],
+      "risk_explanation": "xlrd has changed maintenance and removed xlsx support in later versions; using it without a fallback can break functionality or rely on outdated code. Reading untrusted Excel files can also carry risks.",
+      "mitigation_strategy": "Use openpyxl for .xlsx files with a safe fallback to xlrd for .xls when necessary, and raise clear errors when library is missing.",
+      "original_usage": "xlrd.open_workbook(path); sheet.row_values(0)",
+      "updated_usage": "openpyxl.load_workbook for .xlsx with fallback to xlrd for .xls; explicit errors if not available"
+    },
+    {
+      "id": 4,
+      "file": "input.py",
+      "dependency": "joblib (pickle-based deserialization)",
+      "version": "unknown",
+      "line_numbers": [18, 19],
+      "risk_explanation": "joblib.load uses pickle under the hood and can execute arbitrary code when loading untrusted model files.",
+      "mitigation_strategy": "Require an HMAC-SHA256 signature file and an environment MODEL_SIGNING_KEY to verify model integrity before loading.",
+      "original_usage": "joblib.load(path)",
+      "updated_usage": "Verify HMAC signature (path + '.sig') with MODEL_SIGNING_KEY before calling joblib.load(path)"
+    }
+  ]
+}

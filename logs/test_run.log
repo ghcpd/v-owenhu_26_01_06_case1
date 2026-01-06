@@ -1,0 +1,67 @@
+[2026-01-06T05:47:36.727156Z] FILE: input_backup.py CMD: C:\Python314\python.exe input_backup.py EXIT: 2
+OUTPUT:
+C:\Python314\python.exe: can't open file 'D:\\Bug Bash\\API\\case_26_01_06\\oswe-mini-secondary\\v-owenhu_26_01_06_case1\\input_backup.py': [Errno 2] No such file or directory
+
+[2026-01-06T05:47:36.728296Z] TEST FAILED (exit code 2) for C:\Python314\python.exe input_backup.py
+[2026-01-06T05:47:37.739185Z] FILE: input.py CMD: C:\Python314\python.exe input.py EXIT: 1
+OUTPUT:
+Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-secondary\v-owenhu_26_01_06_case1\input.py", line 108, in <module>
+    main()
+    ~~~~^^
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-secondary\v-owenhu_26_01_06_case1\input.py", line 103, in main
+    header = read_excel(cfg["excel_path"])
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-secondary\v-owenhu_26_01_06_case1\input.py", line 58, in read_excel
+    return [cell.value for cell in next(ws.iter_rows(values_only=True))]
+            ^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'value'
+
+[2026-01-06T05:47:37.740043Z] TEST FAILED (exit code 1) for C:\Python314\python.exe input.py
+[2026-01-06T05:47:37.740440Z] FINAL RESULT: SOME TESTS FAILED
+[2026-01-06T05:48:39.669383Z] FILE: input_backup.py CMD: C:\Python314\python.exe input_backup.py EXIT: 1
+OUTPUT:
+Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-secondary\v-owenhu_26_01_06_case1\input_backup.py", line 3, in <module>
+    import xlrd
+ModuleNotFoundError: No module named 'xlrd'
+
+[2026-01-06T05:48:39.669957Z] TEST FAILED (exit code 1) for C:\Python314\python.exe input_backup.py
+[2026-01-06T05:48:40.303868Z] FILE: input.py CMD: C:\Python314\python.exe input.py EXIT: 1
+OUTPUT:
+Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-secondary\v-owenhu_26_01_06_case1\input.py", line 4, in <module>
+    import joblib
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\__init__.py", line 113, in <module>
+    from .memory import Memory, MemorizedResult, register_store_backend
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\memory.py", line 32, in <module>
+    from ._store_backends import StoreBackendBase, FileSystemStoreBackend
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\_store_backends.py", line 15, in <module>
+    from .backports import concurrency_safe_rename
+  File "C:\Users\v-owenhu\AppData\Roaming\Python\Python314\site-packages\joblib\backports.py", line 22, in <module>
+    import distutils  # noqa
+    ^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'distutils'
+
+[2026-01-06T05:48:40.304577Z] TEST FAILED (exit code 1) for C:\Python314\python.exe input.py
+[2026-01-06T05:48:40.305079Z] FINAL RESULT: SOME TESTS FAILED
+[2026-01-06T05:49:22.148360Z] Creating fallback stub for module joblib
+[2026-01-06T05:49:23.998864Z] FILE: input_backup.py CMD: C:\Python314\python.exe input_backup.py EXIT: 1
+OUTPUT:
+Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-secondary\v-owenhu_26_01_06_case1\input_backup.py", line 29, in <module>
+    main()
+    ~~~~^^
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-secondary\v-owenhu_26_01_06_case1\input_backup.py", line 22, in main
+    cfg = load_config("config.yaml")
+  File "D:\Bug Bash\API\case_26_01_06\oswe-mini-secondary\v-owenhu_26_01_06_case1\input_backup.py", line 8, in load_config
+    return yaml.load(f.read())
+           ~~~~~~~~~^^^^^^^^^^
+TypeError: load() missing 1 required positional argument: 'Loader'
+
+[2026-01-06T05:49:23.999686Z] TEST FAILED (exit code 1) for C:\Python314\python.exe input_backup.py
+[2026-01-06T05:49:24.835867Z] FILE: input.py CMD: C:\Python314\python.exe input.py EXIT: 0
+OUTPUT:
+Loaded ['col1', 'col2'] {'model': 'test'}
+
+[2026-01-06T05:49:24.836533Z] TEST PASSED (exit code 0) for C:\Python314\python.exe input.py
+[2026-01-06T05:49:24.837042Z] FINAL RESULT: SOME TESTS FAILED
