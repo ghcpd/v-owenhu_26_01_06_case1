@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "total_dependency_issues": 4,
+    "critical": 2,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+  },
+  "details": [
+    {
+      "id": 1,
+      "file": "input.py",
+      "dependency": "PyYAML (yaml)",
+      "version": "unknown",
+      "line_numbers": [8],
+      "risk_explanation": "Using yaml.load without specifying a safe loader allows arbitrary object deserialization, which can lead to remote code execution if an attacker controls the YAML input.",
+      "mitigation_strategy": "Replace yaml.load with yaml.safe_load and validate that the loaded config is a mapping; treat non-mapping configs as invalid.",
+      "original_usage": "yaml.load(f.read())",
+      "updated_usage": "yaml.safe_load(f.read()) with type check for mapping"
+    },
+    {
+      "id": 2,
+      "file": "input.py",
+      "dependency": "requests",
+      "version": "unknown",
+      "line_numbers": [11],
+      "risk_explanation": "Unbounded requests.get usage has no timeout, no streaming/size limit, and no URL validation. This opens up to DoS (blocking large responses), resource exhaustion, and SSRF risks if data_url is attacker-controlled.",
+      "mitigation_strategy": "Add URL validation (allow only http/https, disallow private addresses by default), add timeouts, read the response as a stream with an enforced max size, and require an explicit allow_local flag to permit localhost for tests.",
+      "original_usage": "requests.get(url).text",
+      "updated_usage": "requests.get(url, timeout=(5,10), stream=True) with hostname resolution checks and max download size enforcement"
+    },
+    {
+      "id": 3,
+      "file": "input.py",
+      "dependency": "xlrd",
+      "version": "unknown",
+      "line_numbers": [14],
+      "risk_explanation": "`xlrd` has been deprecated for .xlsx in recent releases and reading unknown legacy spreadsheet formats may expose parsing vulnerabilities. Relying on legacy formats increases attack surface.",
+      "mitigation_strategy": "Switch to `openpyxl` for .xlsx files and enforce .xlsx by default; allow legacy formats only when explicitly enabled in config.",
+      "original_usage": "xlrd.open_workbook(path)",
+      "updated_usage": "openpyxl.load_workbook(path, read_only=True, data_only=True) for .xlsx; optional fallback to xlrd only when allow_legacy_excel=True"
+    },
+    {
+      "id": 4,
+      "file": "input.py",
+      "dependency": "joblib (pickle deserialization)",
+      "version": "unknown",
+      "line_numbers": [19],
+      "risk_explanation": "`joblib.load` uses Python's pickle format which can execute arbitrary code during deserialization. Loading models from untrusted sources can lead to remote code execution.",
+      "mitigation_strategy": "Require an expected SHA256 hash in config and verify file integrity before calling joblib.load. Allow unverified loads only when explicitly enabled via config (not the default).",
+      "original_usage": "joblib.load(path)",
+      "updated_usage": "Verify SHA256 of model file against config-provided `model_hash` before calling joblib.load(path)"
+    }
+  ]
+}

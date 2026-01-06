@@ -1,0 +1,5 @@
+data_url: http://127.0.0.1:51578/data.txt
+excel_path: "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\_test_artifacts\sample.xlsx"
+model_path: "D:\Bug Bash\API\case_26_01_06\oswe-mini-prime-new\v-owenhu_26_01_06_case1\_test_artifacts\model.joblib"
+model_hash: 3c9b4f2b113ba74ddd01913f0dd768d5c3f6b79e5e06c62bf2f5f679de219606
+allow_local: true
