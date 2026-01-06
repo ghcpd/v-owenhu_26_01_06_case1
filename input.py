@@ -1,19 +1,19 @@
 import yaml
 import requests
-import xlrd
+import openpyxl
 import joblib
 
 def load_config(path):
     with open(path, "r") as f:
-        return yaml.load(f.read())
+        return yaml.safe_load(f)
 
 def fetch_remote_data(url):
     return requests.get(url).text
 
 def read_excel(path):
-    book = xlrd.open_workbook(path)
-    sheet = book.sheet_by_index(0)
-    return sheet.row_values(0)
+    book = openpyxl.load_workbook(path)
+    sheet = book.active
+    return [cell.value for cell in sheet[1]]
 
 def load_model(path):
     return joblib.load(path)

@@ -1,0 +1,3 @@
+data_url: "https://httpbin.org/get"
+excel_path: "data.xlsx"
+model_path: "model.pkl"

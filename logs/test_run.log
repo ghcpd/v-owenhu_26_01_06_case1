@@ -1,0 +1,30 @@
+[2026-01-06T13:16:06.038371] Detected environment: Windows
+[2026-01-06T13:16:06.039009] Running setup: run_test.bat
+[2026-01-06T13:16:09.360853] Output: Running test for input_backup.py
+Exit code: 1
+Running test for input.py
+Loaded ['Header1', 'Header2'] {'model': 'dummy'}
+Exit code: 0
+
+[2026-01-06T13:16:09.361365] Stderr: Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\grok-fast\v-owenhu_26_01_06_case1\input_backup.py", line 3, in <module>
+    import xlrd
+ModuleNotFoundError: No module named 'xlrd'
+
+[2026-01-06T13:16:09.361910] Exit code: 0
+[2026-01-06T13:16:09.362305] TEST PASSED
+[2026-01-06T13:16:09.362700] Running input_backup.py: python input_backup.py
+[2026-01-06T13:16:09.742315] Output: 
+[2026-01-06T13:16:09.743154] Stderr: Traceback (most recent call last):
+  File "D:\Bug Bash\API\case_26_01_06\grok-fast\v-owenhu_26_01_06_case1\input_backup.py", line 3, in <module>
+    import xlrd
+ModuleNotFoundError: No module named 'xlrd'
+
+[2026-01-06T13:16:09.743670] Exit code: 1
+[2026-01-06T13:16:09.744034] TEST FAILED
+[2026-01-06T13:16:09.744467] Running input.py: python input.py
+[2026-01-06T13:16:12.129152] Output: Loaded ['Header1', 'Header2'] {'model': 'dummy'}
+
+[2026-01-06T13:16:12.129818] Exit code: 0
+[2026-01-06T13:16:12.130417] TEST PASSED
+[2026-01-06T13:16:12.130873] Security fixes verified: secured version works, original has issues.
